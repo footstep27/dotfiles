@@ -12,6 +12,7 @@ brew	go		Go programming language toolchain.
 brew	hugo		Fast static site generator written in Go.
 brew	jq		Command-line JSON processor and pretty-printer.
 brew	libffi		Portable foreign function interface library used by native builds.
+brew	mistral-vibe		Mistral's open-source terminal coding agent that reads, edits and runs code.
 brew	neovim		Modern, extensible Vim-based text editor.
 brew	openssh		SSH client and server tools.
 brew	openssl@3		Cryptography and TLS toolkit and library.

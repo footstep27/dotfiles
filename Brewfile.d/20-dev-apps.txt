@@ -6,6 +6,7 @@ cask	cursor		AI-first code editor with chat, inline edits and agent mode.
 cask	docker-desktop		Desktop app for building and running Docker containers.
 cask	hermes-desktop		Open-source desktop AI agent.
 cask	iterm2		Feature-rich terminal emulator for macOS.
+cask	mistral-vibe-app		Mistral's Vibe desktop app, combining chat and coding-agent sessions.
 cask	visual-studio-code		Extensible code editor from Microsoft.
 cask	wezterm	paths=.wezterm.lua,.wezterm-themes/	GPU-accelerated terminal emulator and multiplexer.
 vscode	catppuccin.catppuccin-vsc	requires=cask:visual-studio-code	Catppuccin pastel color theme for VS Code.
