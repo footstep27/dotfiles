@@ -2,3 +2,4 @@
 cask	brave-browser		Chromium browser with built-in ad and tracker blocking.
 cask	firefox		Mozilla's independent, privacy-focused browser.
 cask	google-chrome		Google's Chromium-based browser with its own sync and services.
+cask	vivaldi		Customizable Chromium browser with a built-in mail client and tab stacks.
